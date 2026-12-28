@@ -15,8 +15,11 @@ Help job seekers and university students discover relevant jobs and mandatory in
 ## Prototype technology
 React Native, Expo, JavaScript, Node.js and SQLite.
 
+## Prototype source (28 December 2026)
+[Download the sanitized mobile/server prototype source ZIP](./Job-Opportunity-ASG-Prototype-Source.zip). This snapshot is the earlier 1.2 prototype, not the later installed iPhone version. The archive includes local setup instructions and tests. CV matching, demo workflows and HTTP integration tests passed.
+
 ## Current status
-This is a portfolio project, not a production recruitment service. Real employer integration and server deployment remain in development. Private or login-only listings are not automatically accessible. The latest on-device source is being prepared for publication; no personal data, CVs, credentials, or application records will be included.
+This is a portfolio project, not a production recruitment service. Real employer integration and server deployment remain in development. Private or login-only listings are not automatically accessible. The latest on-device source is still being prepared for publication. The published archive excludes personal contact details, stored CVs, credentials and application records.
 
 ## Author
 [Ahmed Elgabarasy on LinkedIn](https://www.linkedin.com/in/ahmed-sobhy-0b1270307/)
